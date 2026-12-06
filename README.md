@@ -2,7 +2,7 @@
 
 🗓 **Periode:** 2026-11-30 07:00:00 WIB – 2026-12-06 07:00:00 WIB
 
-🔄 **Updated at:** 2026-12-06 10:42:04 WIB
+🔄 **Updated at:** 2026-12-06 19:54:40 WIB
 
 | # | Foto | Nama Member | Messages/Week | Prev Rank |
 |------|------|-------------|----------|-----------|
@@ -40,7 +40,7 @@
 | 32 | <img src="https://production.jkt48pm.my.id/static/profileImages/user/ddc1ecdd-ab65-4d4c-87ec-968a70016903/profile-img-1748494261432.jpg" width="60" /> | Ella JKT48 | 65 | 37 |
 | 33 | <img src="https://production.jkt48pm.my.id/static/profileImages/tmp/profile-img-1787759324541.jpg" width="60" /> | Fiony JKT48 | 60 | 25 |
 | 34 | <img src="https://production.jkt48pm.my.id/static/profileImages/user/c33ea86b-5e59-4122-917e-c2c3958cada8/profile-img-1778317907696.jpg" width="60" /> | Bella JKT48 | 60 | 29 |
-| 35 | <img src="https://production.jkt48pm.my.id/static/profileImages/tmp/profile-img-1794392389262.jpg" width="60" /> | Nachia JKT48 | 51 | 31 |
+| 35 | <img src="https://production.jkt48pm.my.id/static/profileImages/tmp/profile-img-1796556300468.jpg" width="60" /> | Nachia JKT48 | 51 | 31 |
 | 36 | <img src="https://production.jkt48pm.my.id/static/profileImages/tmp/profile-img-1768923095906.jpg" width="60" /> | Christy JKT48 | 51 | 35 |
 | 37 | <img src="https://production.jkt48pm.my.id/static/profileImages/tmp/profile-img-1780988221379.jpg" width="60" /> | Oniel JKT48 | 50 | 45 |
 | 38 | <img src="https://production.jkt48pm.my.id/static/profileImages/tmp/profile-img-1767769058694.jpg" width="60" /> | Aralie JKT48 | 48 | 40 |
