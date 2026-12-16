@@ -2,7 +2,7 @@
 
 🗓 **Periode:** 2026-12-07 07:00:00 WIB – 2026-12-13 07:00:00 WIB
 
-🔄 **Updated at:** 2026-12-16 13:53:47 WIB
+🔄 **Updated at:** 2026-12-17 00:47:21 WIB
 
 | # | Foto | Nama Member | Messages/Week | Prev Rank |
 |------|------|-------------|----------|-----------|
@@ -47,7 +47,7 @@
 | 39 | <img src="https://production.jkt48pm.my.id/static/profileImages/tmp/profile-img-1756781665164.jpg" width="60" /> | Indah JKT48 | 30 | 39 |
 | 40 | <img src="https://production.jkt48pm.my.id/static/profileImages/tmp/profile-img-1778325453977.jpg" width="60" /> | Nayla JKT48 | 28 | 40 |
 | 41 | <img src="https://production.jkt48pm.my.id/static/profileImages/member/olla/olla.jpg" width="60" /> | Olla JKT48 | 27 | 41 |
-| 42 | <img src="https://production.jkt48pm.my.id/static/profileImages/tmp/profile-img-1765564066271.jpg" width="60" /> | Kathrina JKT48 | 25 | 42 |
+| 42 | <img src="https://production.jkt48pm.my.id/static/profileImages/tmp/profile-img-1797438868467.jpg" width="60" /> | Kathrina JKT48 | 25 | 42 |
 | 43 | <img src="https://production.jkt48pm.my.id/static/profileImages/tmp/profile-img-1763909067953.png" width="60" /> | Gracie JKT48 | 22 | 43 |
 | 44 | <img src="https://production.jkt48pm.my.id/static/profileImages/tmp/profile-img-1767809890060.jpg" width="60" /> | Elin JKT48 | 18 | 44 |
 | 45 | <img src="https://production.jkt48pm.my.id/static/profileImages/tmp/profile-img-1783926224554.jpg" width="60" /> | Muthe JKT48 | 18 | 45 |
