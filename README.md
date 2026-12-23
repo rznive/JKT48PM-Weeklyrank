@@ -2,7 +2,7 @@
 
 🗓 **Periode:** 2026-12-14 07:00:00 WIB – 2026-12-20 07:00:00 WIB
 
-🔄 **Updated at:** 2026-12-23 11:57:16 WIB
+🔄 **Updated at:** 2026-12-23 19:04:43 WIB
 
 | # | Foto | Nama Member | Messages/Week | Prev Rank |
 |------|------|-------------|----------|-----------|
@@ -35,7 +35,7 @@
 | 27 | <img src="https://production.jkt48pm.my.id/static/profileImages/tmp/profile-img-1784723747348.jpg" width="60" /> | Erine JKT48 | 54 | 27 |
 | 28 | <img src="https://production.jkt48pm.my.id/static/profileImages/tmp/profile-img-1748500385099.jpg" width="60" /> | Lana JKT48 | 44 | 28 |
 | 29 | <img src="https://production.jkt48pm.my.id/static/profileImages/tmp/profile-img-1746694606252.jpg" width="60" /> | Danella JKT48 | 37 | 29 |
-| 30 | <img src="https://production.jkt48pm.my.id/static/profileImages/tmp/profile-img-1796556300468.jpg" width="60" /> | Nachia JKT48 | 35 | 30 |
+| 30 | <img src="https://production.jkt48pm.my.id/static/profileImages/tmp/profile-img-1798012925196.jpg" width="60" /> | Nachia JKT48 | 35 | 30 |
 | 31 | <img src="https://production.jkt48pm.my.id/static/profileImages/tmp/profile-img-1775455733708.jpg" width="60" /> | Jessi JKT48 | 34 | 31 |
 | 32 | <img src="https://production.jkt48pm.my.id/static/profileImages/member/lulu/lulu.jpg" width="60" /> | Lulu JKT48 | 31 | 32 |
 | 33 | <img src="https://production.jkt48pm.my.id/static/profileImages/tmp/profile-img-1765110747895.jpg" width="60" /> | Raisha JKT48 | 31 | 33 |
