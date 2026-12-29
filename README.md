@@ -2,7 +2,7 @@
 
 🗓 **Periode:** 2026-12-21 07:00:00 WIB – 2026-12-27 07:00:00 WIB
 
-🔄 **Updated at:** 2026-12-29 17:28:58 WIB
+🔄 **Updated at:** 2026-12-30 01:31:48 WIB
 
 | # | Foto | Nama Member | Messages/Week | Prev Rank |
 |------|------|-------------|----------|-----------|
@@ -21,7 +21,7 @@
 | 13 | <img src="https://production.jkt48pm.my.id/static/profileImages/tmp/profile-img-1790055497729.jpg" width="60" /> | Delynn JKT48 | 113 | 13 |
 | 14 | <img src="https://production.jkt48pm.my.id/static/profileImages/user/c33ea86b-5e59-4122-917e-c2c3958cada8/profile-img-1778318091544.jpg" width="60" /> | Jazzy JKT48 | 107 | 14 |
 | 15 | <img src="https://production.jkt48pm.my.id/static/profileImages/user/c33ea86b-5e59-4122-917e-c2c3958cada8/profile-img-1778318054678.jpg" width="60" /> | Maxine JKT48 | 107 | 15 |
-| 16 | <img src="https://production.jkt48pm.my.id/static/profileImages/tmp/profile-img-1775455733708.jpg" width="60" /> | Jessi JKT48 | 106 | 16 |
+| 16 | <img src="https://production.jkt48pm.my.id/static/profileImages/tmp/profile-img-1798556519344.jpg" width="60" /> | Jessi JKT48 | 106 | 16 |
 | 17 | <img src="https://production.jkt48pm.my.id/static/profileImages/user/c33ea86b-5e59-4122-917e-c2c3958cada8/profile-img-1778317429033.jpg" width="60" /> | Fera JKT48 | 102 | 17 |
 | 18 | <img src="https://production.jkt48pm.my.id/static/profileImages/user/c33ea86b-5e59-4122-917e-c2c3958cada8/profile-img-1778318020235.jpg" width="60" /> | Heidi JKT48 | 96 | 18 |
 | 19 | <img src="https://production.jkt48pm.my.id/static/profileImages/tmp/profile-img-1773215363148.jpg" width="60" /> | Fritzy JKT48 | 92 | 19 |
