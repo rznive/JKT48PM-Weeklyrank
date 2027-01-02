@@ -2,12 +2,12 @@
 
 🗓 **Periode:** 2026-12-21 07:00:00 WIB – 2026-12-27 07:00:00 WIB
 
-🔄 **Updated at:** 2027-01-02 16:56:25 WIB
+🔄 **Updated at:** 2027-01-02 23:48:36 WIB
 
 | # | Foto | Nama Member | Messages/Week | Prev Rank |
 |------|------|-------------|----------|-----------|
 | 1 | <img src="https://production.jkt48pm.my.id/static/profileImages/user/c33ea86b-5e59-4122-917e-c2c3958cada8/profile-img-1778317853847.jpg" width="60" /> | Carissa JKT48 | 709 | 1 |
-| 2 | <img src="https://production.jkt48pm.my.id/static/profileImages/user/ddc1ecdd-ab65-4d4c-87ec-968a70016903/profile-img-1748496507881.jpg" width="60" /> | Jemima JKT48 | 393 | 2 |
+| 2 | <img src="https://production.jkt48pm.my.id/static/profileImages/tmp/profile-img-1798895777331.jpg" width="60" /> | Jemima JKT48 | 393 | 2 |
 | 3 | <img src="https://production.jkt48pm.my.id/static/profileImages/user/ddc1ecdd-ab65-4d4c-87ec-968a70016903/profile-img-1748496802271.jpg" width="60" /> | Intan JKT48 | 374 | 3 |
 | 4 | <img src="https://production.jkt48pm.my.id/static/profileImages/tmp/profile-img-1789573859691.jpg" width="60" /> | Lia JKT48 | 268 | 4 |
 | 5 | <img src="https://production.jkt48pm.my.id/static/profileImages/user/c33ea86b-5e59-4122-917e-c2c3958cada8/profile-img-1778317951565.jpg" width="60" /> | Fahira JKT48 | 221 | 5 |
